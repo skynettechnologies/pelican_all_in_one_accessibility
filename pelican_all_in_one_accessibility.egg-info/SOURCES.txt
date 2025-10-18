@@ -1,0 +1,9 @@
+README.md
+setup.py
+pelican/plugins/all_in_one_accessibility/__init__.py
+pelican/plugins/all_in_one_accessibility/all_in_one_accessibility.py
+pelican_all_in_one_accessibility.egg-info/PKG-INFO
+pelican_all_in_one_accessibility.egg-info/SOURCES.txt
+pelican_all_in_one_accessibility.egg-info/dependency_links.txt
+pelican_all_in_one_accessibility.egg-info/requires.txt
+pelican_all_in_one_accessibility.egg-info/top_level.txt
